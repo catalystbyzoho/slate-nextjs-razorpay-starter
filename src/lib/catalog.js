@@ -1,0 +1,800 @@
+export const STORE_CURRENCY = "INR";
+
+export const SHOP_INFO = {
+  name: "Shop",
+  description:
+    "Curated everyday hardware, carry goods, and homeware designed for calm daily rituals — with instant Razorpay checkout.",
+};
+
+export const DEFAULT_CATEGORIES = [
+  {
+    id: "cat_audio_tech",
+    handle: "audio-tech",
+    title: "Audio & Tech",
+    description:
+      "Precision acoustic gear, wireless power, and tactile desktop hardware.",
+  },
+  {
+    id: "cat_workspace",
+    handle: "workspace",
+    title: "Desk & Workspace",
+    description:
+      "Focused tools crafted from anodized aluminum, merino felt, and full-grain leather.",
+  },
+  {
+    id: "cat_carry_travel",
+    handle: "carry-travel",
+    title: "Carry & Travel",
+    description:
+      "Weather-resistant packs, travel essentials, and heavyweight organic layers.",
+  },
+  {
+    id: "cat_home_living",
+    handle: "home-living",
+    title: "Home & Living",
+    description:
+      "Hand-glazed stoneware and insulated vessels made for slow mornings.",
+  },
+];
+
+function money(amount) {
+  return {
+    amount: String(amount),
+    currencyCode: STORE_CURRENCY,
+  };
+}
+
+export const DEFAULT_PRODUCTS = [
+  {
+    id: "prod_studio_anc_headphones",
+    handle: "studio-anc-headphones",
+    title: "Studio ANC Headphones",
+    description:
+      "Custom 40mm beryllium-coated drivers paired with adaptive hybrid noise cancellation and 45 hours of battery life. Memory-foam ear cushions wrapped in breathable vegan leather deliver all-day listening comfort.",
+    availableForSale: true,
+    productType: "Audio",
+    vendor: "Studio Audio",
+    tags: ["wireless", "anc", "bluetooth", "featured"],
+    categoryHandles: ["audio-tech"],
+    createdAt: "2026-10-18T10:00:00Z",
+    bestsellerScore: 98,
+    seo: {
+      title: "Studio ANC Headphones",
+      description: "Wireless adaptive noise-cancelling over-ear headphones.",
+    },
+    featuredImage: {
+      url: "/images/products/studio-headphones.svg",
+      altText: "Illustration of the over-ear headphones",
+      width: 900,
+      height: 1200,
+    },
+    images: [
+      {
+        url: "/images/products/studio-headphones.svg",
+        altText: "Illustration of the over-ear headphones",
+        width: 900,
+        height: 1200,
+      },
+    ],
+    options: [
+      {
+        id: "opt_headphones_color",
+        name: "Finish",
+        values: ["Matte Black", "Warm Graphite"],
+      },
+    ],
+    priceRange: {
+      minVariantPrice: money(12999),
+      maxVariantPrice: money(12999),
+    },
+    compareAtPriceRange: {
+      minVariantPrice: money(15999),
+      maxVariantPrice: money(15999),
+    },
+    variants: [
+      {
+        id: "var_headphones_matte_black",
+        title: "Matte Black",
+        availableForSale: true,
+        selectedOptions: [{ name: "Finish", value: "Matte Black" }],
+        price: money(12999),
+        compareAtPrice: money(15999),
+        image: {
+          url: "/images/products/studio-headphones.svg",
+          altText: "Illustration of the over-ear headphones",
+          width: 900,
+          height: 1200,
+        },
+      },
+      {
+        id: "var_headphones_warm_graphite",
+        title: "Warm Graphite",
+        availableForSale: true,
+        selectedOptions: [{ name: "Finish", value: "Warm Graphite" }],
+        price: money(12999),
+        compareAtPrice: money(15999),
+        image: {
+          url: "/images/products/studio-headphones.svg",
+          altText: "Illustration of the over-ear headphones",
+          width: 900,
+          height: 1200,
+        },
+      },
+    ],
+  },
+  {
+    id: "prod_monolith_keyboard",
+    handle: "monolith-75-mechanical-keyboard",
+    title: "Monolith 75% Mechanical Keyboard",
+    description:
+      "CNC-machined 6063 aluminum chassis with gasket-mounted acoustic dampening, hot-swappable switches, and PBT dye-sublimated keycaps. Connects seamlessly via USB-C or tri-mode low-latency Bluetooth 5.3.",
+    availableForSale: true,
+    productType: "Workspace",
+    vendor: "Monolith",
+    tags: ["keyboard", "mechanical", "aluminum", "wireless"],
+    categoryHandles: ["workspace", "audio-tech"],
+    createdAt: "2026-10-16T10:00:00Z",
+    bestsellerScore: 94,
+    seo: {
+      title: "Monolith 75% Mechanical Keyboard",
+      description: "Anodized aluminum gasket-mounted wireless mechanical keyboard.",
+    },
+    featuredImage: {
+      url: "/images/products/mechanical-keyboard.svg",
+      altText: "Illustration of the mechanical keyboard",
+      width: 900,
+      height: 1200,
+    },
+    images: [
+      {
+        url: "/images/products/mechanical-keyboard.svg",
+        altText: "Illustration of the mechanical keyboard",
+        width: 900,
+        height: 1200,
+      },
+    ],
+    options: [
+      {
+        id: "opt_keyboard_switch",
+        name: "Switch",
+        values: ["Tactile Brown", "Linear Red", "Silent Cream"],
+      },
+    ],
+    priceRange: {
+      minVariantPrice: money(8499),
+      maxVariantPrice: money(8999),
+    },
+    compareAtPriceRange: null,
+    variants: [
+      {
+        id: "var_keyboard_tactile",
+        title: "Tactile Brown",
+        availableForSale: true,
+        selectedOptions: [{ name: "Switch", value: "Tactile Brown" }],
+        price: money(8499),
+        compareAtPrice: null,
+        image: {
+          url: "/images/products/mechanical-keyboard.svg",
+          altText: "Illustration of the mechanical keyboard",
+          width: 900,
+          height: 1200,
+        },
+      },
+      {
+        id: "var_keyboard_linear",
+        title: "Linear Red",
+        availableForSale: true,
+        selectedOptions: [{ name: "Switch", value: "Linear Red" }],
+        price: money(8499),
+        compareAtPrice: null,
+        image: {
+          url: "/images/products/mechanical-keyboard.svg",
+          altText: "Illustration of the mechanical keyboard",
+          width: 900,
+          height: 1200,
+        },
+      },
+      {
+        id: "var_keyboard_silent",
+        title: "Silent Cream",
+        availableForSale: true,
+        selectedOptions: [{ name: "Switch", value: "Silent Cream" }],
+        price: money(8999),
+        compareAtPrice: null,
+        image: {
+          url: "/images/products/mechanical-keyboard.svg",
+          altText: "Illustration of the mechanical keyboard",
+          width: 900,
+          height: 1200,
+        },
+      },
+    ],
+  },
+  {
+    id: "prod_nomad_backpack",
+    handle: "nomad-waxed-canvas-backpack",
+    title: "Nomad Waxed Canvas Backpack",
+    description:
+      "22L everyday commuter pack crafted from water-repellent Halley Stevensons waxed cotton canvas and vegetable-tanned bridle leather. Features a suspended 16-inch laptop sleeve and quick-access magnetic front pocket.",
+    availableForSale: true,
+    productType: "Carry",
+    vendor: "Atelier Carry",
+    tags: ["backpack", "canvas", "commute", "travel"],
+    categoryHandles: ["carry-travel"],
+    createdAt: "2026-10-14T10:00:00Z",
+    bestsellerScore: 91,
+    seo: {
+      title: "Nomad Waxed Canvas Backpack",
+      description: "Weather-resistant 22L waxed canvas backpack with leather trim.",
+    },
+    featuredImage: {
+      url: "/images/products/canvas-backpack.svg",
+      altText: "Illustration of the canvas backpack",
+      width: 900,
+      height: 1200,
+    },
+    images: [
+      {
+        url: "/images/products/canvas-backpack.svg",
+        altText: "Illustration of the canvas backpack",
+        width: 900,
+        height: 1200,
+      },
+    ],
+    options: [
+      {
+        id: "opt_backpack_color",
+        name: "Color",
+        values: ["Olive Moss", "Field Tan"],
+      },
+    ],
+    priceRange: {
+      minVariantPrice: money(5499),
+      maxVariantPrice: money(5499),
+    },
+    compareAtPriceRange: {
+      minVariantPrice: money(6499),
+      maxVariantPrice: money(6499),
+    },
+    variants: [
+      {
+        id: "var_backpack_olive",
+        title: "Olive Moss",
+        availableForSale: true,
+        selectedOptions: [{ name: "Color", value: "Olive Moss" }],
+        price: money(5499),
+        compareAtPrice: money(6499),
+        image: {
+          url: "/images/products/canvas-backpack.svg",
+          altText: "Illustration of the canvas backpack",
+          width: 900,
+          height: 1200,
+        },
+      },
+      {
+        id: "var_backpack_tan",
+        title: "Field Tan",
+        availableForSale: true,
+        selectedOptions: [{ name: "Color", value: "Field Tan" }],
+        price: money(5499),
+        compareAtPrice: money(6499),
+        image: {
+          url: "/images/products/canvas-backpack.svg",
+          altText: "Illustration of the canvas backpack",
+          width: 900,
+          height: 1200,
+        },
+      },
+    ],
+  },
+  {
+    id: "prod_sora_pourover",
+    handle: "sora-stoneware-pourover-set",
+    title: "Sora Stoneware Pour-Over Set",
+    description:
+      "Wheel-thrown speckled stoneware dripper and matching 500ml server designed for thermal stability during extraction. Spiral interior ribs maintain clean airflow for balanced, sweet filter coffee.",
+    availableForSale: true,
+    productType: "Homeware",
+    vendor: "Sora Craft",
+    tags: ["coffee", "ceramic", "stoneware", "kitchen"],
+    categoryHandles: ["home-living"],
+    createdAt: "2026-10-12T10:00:00Z",
+    bestsellerScore: 88,
+    seo: {
+      title: "Sora Stoneware Pour-Over Set",
+      description: "Hand-glazed ceramic pour-over coffee dripper and carafe.",
+    },
+    featuredImage: {
+      url: "/images/products/ceramic-pourover.svg",
+      altText: "Illustration of the ceramic pour-over set",
+      width: 900,
+      height: 1200,
+    },
+    images: [
+      {
+        url: "/images/products/ceramic-pourover.svg",
+        altText: "Illustration of the ceramic pour-over set",
+        width: 900,
+        height: 1200,
+      },
+    ],
+    options: [
+      {
+        id: "opt_pourover_glaze",
+        name: "Glaze",
+        values: ["Speckled Sand", "Kiln Ivory"],
+      },
+    ],
+    priceRange: {
+      minVariantPrice: money(2799),
+      maxVariantPrice: money(2799),
+    },
+    compareAtPriceRange: null,
+    variants: [
+      {
+        id: "var_pourover_sand",
+        title: "Speckled Sand",
+        availableForSale: true,
+        selectedOptions: [{ name: "Glaze", value: "Speckled Sand" }],
+        price: money(2799),
+        compareAtPrice: null,
+        image: {
+          url: "/images/products/ceramic-pourover.svg",
+          altText: "Illustration of the ceramic pour-over set",
+          width: 900,
+          height: 1200,
+        },
+      },
+      {
+        id: "var_pourover_ivory",
+        title: "Kiln Ivory",
+        availableForSale: true,
+        selectedOptions: [{ name: "Glaze", value: "Kiln Ivory" }],
+        price: money(2799),
+        compareAtPrice: null,
+        image: {
+          url: "/images/products/ceramic-pourover.svg",
+          altText: "Illustration of the ceramic pour-over set",
+          width: 900,
+          height: 1200,
+        },
+      },
+    ],
+  },
+  {
+    id: "prod_merino_desk_mat",
+    handle: "merino-felt-leather-desk-mat",
+    title: "Merino Felt & Leather Desk Mat",
+    description:
+      "3mm German merino wool felt paired with a stitched full-grain leather cable organizer strip. Softens desk acoustics, warms cold work surfaces, and keeps your keyboard and mouse grounded.",
+    availableForSale: true,
+    productType: "Workspace",
+    vendor: "Monolith",
+    tags: ["desk", "felt", "leather", "workspace"],
+    categoryHandles: ["workspace"],
+    createdAt: "2026-10-10T10:00:00Z",
+    bestsellerScore: 85,
+    seo: {
+      title: "Merino Felt & Leather Desk Mat",
+      description: "Wool felt desk pad with vegetable-tanned leather accent.",
+    },
+    featuredImage: {
+      url: "/images/products/desk-mat.svg",
+      altText: "Illustration of the felt desk mat",
+      width: 900,
+      height: 1200,
+    },
+    images: [
+      {
+        url: "/images/products/desk-mat.svg",
+        altText: "Illustration of the felt desk mat",
+        width: 900,
+        height: 1200,
+      },
+    ],
+    options: [
+      {
+        id: "opt_deskmat_size",
+        name: "Size",
+        values: ["Medium (70x30cm)", "Large (90x40cm)"],
+      },
+    ],
+    priceRange: {
+      minVariantPrice: money(2199),
+      maxVariantPrice: money(2699),
+    },
+    compareAtPriceRange: null,
+    variants: [
+      {
+        id: "var_deskmat_medium",
+        title: "Medium (70x30cm)",
+        availableForSale: true,
+        selectedOptions: [{ name: "Size", value: "Medium (70x30cm)" }],
+        price: money(2199),
+        compareAtPrice: null,
+        image: {
+          url: "/images/products/desk-mat.svg",
+          altText: "Illustration of the felt desk mat",
+          width: 900,
+          height: 1200,
+        },
+      },
+      {
+        id: "var_deskmat_large",
+        title: "Large (90x40cm)",
+        availableForSale: true,
+        selectedOptions: [{ name: "Size", value: "Large (90x40cm)" }],
+        price: money(2699),
+        compareAtPrice: null,
+        image: {
+          url: "/images/products/desk-mat.svg",
+          altText: "Illustration of the felt desk mat",
+          width: 900,
+          height: 1200,
+        },
+      },
+    ],
+  },
+  {
+    id: "prod_travel_tumbler",
+    handle: "vacuum-insulated-tumbler",
+    title: "Vacuum Insulated Tumbler",
+    description:
+      "Double-wall 18/8 stainless steel tumbler with a ceramic interior lining that preserves pure coffee and tea flavor without metallic aftertaste. Leak-proof 360-degree sip lid fits standard cup holders.",
+    availableForSale: true,
+    productType: "Drinkware",
+    vendor: "Everyday Living",
+    tags: ["tumbler", "insulated", "coffee", "travel"],
+    categoryHandles: ["home-living", "carry-travel"],
+    createdAt: "2026-10-08T10:00:00Z",
+    bestsellerScore: 92,
+    seo: {
+      title: "Vacuum Insulated Tumbler",
+      description: "Ceramic-lined double-wall insulated travel tumbler.",
+    },
+    featuredImage: {
+      url: "/images/products/travel-tumbler.svg",
+      altText: "Illustration of the insulated travel tumbler",
+      width: 900,
+      height: 1200,
+    },
+    images: [
+      {
+        url: "/images/products/travel-tumbler.svg",
+        altText: "Illustration of the insulated travel tumbler",
+        width: 900,
+        height: 1200,
+      },
+    ],
+    options: [
+      {
+        id: "opt_tumbler_capacity",
+        name: "Capacity",
+        values: ["350ml", "470ml"],
+      },
+    ],
+    priceRange: {
+      minVariantPrice: money(1499),
+      maxVariantPrice: money(1799),
+    },
+    compareAtPriceRange: {
+      minVariantPrice: money(1899),
+      maxVariantPrice: money(2199),
+    },
+    variants: [
+      {
+        id: "var_tumbler_350",
+        title: "350ml",
+        availableForSale: true,
+        selectedOptions: [{ name: "Capacity", value: "350ml" }],
+        price: money(1499),
+        compareAtPrice: money(1899),
+        image: {
+          url: "/images/products/travel-tumbler.svg",
+          altText: "Illustration of the insulated travel tumbler",
+          width: 900,
+          height: 1200,
+        },
+      },
+      {
+        id: "var_tumbler_470",
+        title: "470ml",
+        availableForSale: true,
+        selectedOptions: [{ name: "Capacity", value: "470ml" }],
+        price: money(1799),
+        compareAtPrice: money(2199),
+        image: {
+          url: "/images/products/travel-tumbler.svg",
+          altText: "Illustration of the insulated travel tumbler",
+          width: 900,
+          height: 1200,
+        },
+      },
+    ],
+  },
+  {
+    id: "prod_wireless_dock",
+    handle: "magstand-dual-wireless-dock",
+    title: "MagStand Dual Wireless Dock",
+    description:
+      "Weighted brushed aluminum Qi2 magnetic charging stand that powers your phone at 15W and earbuds simultaneously. Micro-suction base stays firmly planted for effortless one-handed detachment.",
+    availableForSale: true,
+    productType: "Tech",
+    vendor: "Studio Audio",
+    tags: ["charger", "wireless", "qi2", "aluminum"],
+    categoryHandles: ["audio-tech", "workspace"],
+    createdAt: "2026-10-06T10:00:00Z",
+    bestsellerScore: 86,
+    seo: {
+      title: "MagStand Dual Wireless Dock",
+      description: "Brushed aluminum 15W Qi2 magnetic dual wireless charging stand.",
+    },
+    featuredImage: {
+      url: "/images/products/wireless-dock.svg",
+      altText: "Illustration of the wireless charging dock",
+      width: 900,
+      height: 1200,
+    },
+    images: [
+      {
+        url: "/images/products/wireless-dock.svg",
+        altText: "Illustration of the wireless charging dock",
+        width: 900,
+        height: 1200,
+      },
+    ],
+    options: [
+      {
+        id: "opt_dock_finish",
+        name: "Finish",
+        values: ["Brushed Silver", "Anodized Slate"],
+      },
+    ],
+    priceRange: {
+      minVariantPrice: money(3999),
+      maxVariantPrice: money(3999),
+    },
+    compareAtPriceRange: null,
+    variants: [
+      {
+        id: "var_dock_silver",
+        title: "Brushed Silver",
+        availableForSale: true,
+        selectedOptions: [{ name: "Finish", value: "Brushed Silver" }],
+        price: money(3999),
+        compareAtPrice: null,
+        image: {
+          url: "/images/products/wireless-dock.svg",
+          altText: "Illustration of the wireless charging dock",
+          width: 900,
+          height: 1200,
+        },
+      },
+      {
+        id: "var_dock_slate",
+        title: "Anodized Slate",
+        availableForSale: true,
+        selectedOptions: [{ name: "Finish", value: "Anodized Slate" }],
+        price: money(3999),
+        compareAtPrice: null,
+        image: {
+          url: "/images/products/wireless-dock.svg",
+          altText: "Illustration of the wireless charging dock",
+          width: 900,
+          height: 1200,
+        },
+      },
+    ],
+  },
+  {
+    id: "prod_organic_hoodie",
+    handle: "heavyweight-organic-cotton-hoodie",
+    title: "Heavyweight Organic Cotton Hoodie",
+    description:
+      "Cut and sewn from 480 GSM loopwheel organic combed cotton with a structured double-lined hood, dropped shoulders, and garment-dyed sage olive finish that softens with every wash.",
+    availableForSale: true,
+    productType: "Apparel",
+    vendor: "Atelier Basics",
+    tags: ["apparel", "hoodie", "organic", "cotton"],
+    categoryHandles: ["carry-travel", "home-living"],
+    createdAt: "2026-10-04T10:00:00Z",
+    bestsellerScore: 89,
+    seo: {
+      title: "Heavyweight Organic Cotton Hoodie",
+      description: "480 GSM garment-dyed organic cotton pullover hoodie.",
+    },
+    featuredImage: {
+      url: "/images/products/organic-hoodie.svg",
+      altText: "Illustration of the pullover hoodie",
+      width: 900,
+      height: 1200,
+    },
+    images: [
+      {
+        url: "/images/products/organic-hoodie.svg",
+        altText: "Illustration of the pullover hoodie",
+        width: 900,
+        height: 1200,
+      },
+    ],
+    options: [
+      {
+        id: "opt_hoodie_size",
+        name: "Size",
+        values: ["S", "M", "L", "XL"],
+      },
+    ],
+    priceRange: {
+      minVariantPrice: money(3299),
+      maxVariantPrice: money(3299),
+    },
+    compareAtPriceRange: null,
+    variants: [
+      {
+        id: "var_hoodie_s",
+        title: "S",
+        availableForSale: true,
+        selectedOptions: [{ name: "Size", value: "S" }],
+        price: money(3299),
+        compareAtPrice: null,
+        image: {
+          url: "/images/products/organic-hoodie.svg",
+          altText: "Illustration of the pullover hoodie",
+          width: 900,
+          height: 1200,
+        },
+      },
+      {
+        id: "var_hoodie_m",
+        title: "M",
+        availableForSale: true,
+        selectedOptions: [{ name: "Size", value: "M" }],
+        price: money(3299),
+        compareAtPrice: null,
+        image: {
+          url: "/images/products/organic-hoodie.svg",
+          altText: "Illustration of the pullover hoodie",
+          width: 900,
+          height: 1200,
+        },
+      },
+      {
+        id: "var_hoodie_l",
+        title: "L",
+        availableForSale: true,
+        selectedOptions: [{ name: "Size", value: "L" }],
+        price: money(3299),
+        compareAtPrice: null,
+        image: {
+          url: "/images/products/organic-hoodie.svg",
+          altText: "Illustration of the pullover hoodie",
+          width: 900,
+          height: 1200,
+        },
+      },
+      {
+        id: "var_hoodie_xl",
+        title: "XL",
+        availableForSale: false,
+        selectedOptions: [{ name: "Size", value: "XL" }],
+        price: money(3299),
+        compareAtPrice: null,
+        image: {
+          url: "/images/products/organic-hoodie.svg",
+          altText: "Illustration of the pullover hoodie",
+          width: 900,
+          height: 1200,
+        },
+      },
+    ],
+  },
+];
+
+export function filterAndSortProducts(
+  products = DEFAULT_PRODUCTS,
+  { query = "", category = "", sort = "CREATED_AT" } = {}
+) {
+  const normalizedQuery = query.trim().toLowerCase();
+  const normalizedCategory = category.trim().toLowerCase();
+
+  let list = [...products];
+
+  if (normalizedCategory && normalizedCategory !== "all") {
+    list = list.filter((product) =>
+      product.categoryHandles?.some(
+        (handle) => handle.toLowerCase() === normalizedCategory
+      )
+    );
+  }
+
+  if (normalizedQuery) {
+    list = list.filter((product) => {
+      const searchable = [
+        product.title,
+        product.description,
+        product.vendor,
+        product.productType,
+        ...(product.tags || []),
+      ]
+        .filter(Boolean)
+        .join(" ")
+        .toLowerCase();
+      return searchable.includes(normalizedQuery);
+    });
+  }
+
+  if (sort === "PRICE_ASC" || sort === "PRICE_DESC") {
+    const priceById = new Map(
+      list.map((p) => [p, Number(p.priceRange?.minVariantPrice?.amount || 0)])
+    );
+    list.sort((a, b) =>
+      sort === "PRICE_ASC"
+        ? priceById.get(a) - priceById.get(b)
+        : priceById.get(b) - priceById.get(a)
+    );
+  } else if (sort === "BEST_SELLING") {
+    list.sort((a, b) => (b.bestsellerScore || 0) - (a.bestsellerScore || 0));
+  } else if (sort === "TITLE") {
+    list.sort((a, b) => a.title.localeCompare(b.title));
+  } else {
+    const timeByProduct = new Map(
+      list.map((p) => [p, new Date(p.createdAt || 0).getTime()])
+    );
+    list.sort((a, b) => timeByProduct.get(b) - timeByProduct.get(a));
+  }
+
+  return list;
+}
+
+export function getProductByHandleFromList(
+  handle,
+  products = DEFAULT_PRODUCTS
+) {
+  if (!handle) return null;
+  return products.find((p) => p.handle === handle) || null;
+}
+
+export function getRecommendationsForProduct(
+  product,
+  products = DEFAULT_PRODUCTS,
+  limit = 4
+) {
+  if (!product) return [];
+  const categories = new Set(product.categoryHandles || []);
+  const others = products.filter((p) => p.id !== product.id);
+  const scored = others.map((candidate) => {
+    const sharedCategories = (candidate.categoryHandles || []).filter((c) =>
+      categories.has(c)
+    ).length;
+    return {
+      product: candidate,
+      score: sharedCategories * 100 + (candidate.bestsellerScore || 0),
+    };
+  });
+  scored.sort((a, b) => b.score - a.score);
+  return scored.slice(0, limit).map((entry) => entry.product);
+}
+
+const DEFAULT_VARIANT_MAP = new Map();
+for (const product of DEFAULT_PRODUCTS) {
+  for (const variant of product.variants || []) {
+    DEFAULT_VARIANT_MAP.set(variant.id, { product, variant });
+  }
+}
+
+export function findVariantById(
+  variantId,
+  products = DEFAULT_PRODUCTS
+) {
+  if (!variantId) return null;
+  if (products === DEFAULT_PRODUCTS) {
+    return DEFAULT_VARIANT_MAP.get(variantId) || null;
+  }
+  for (const product of products) {
+    const variant = (product.variants || []).find((v) => v.id === variantId);
+    if (variant) {
+      return { product, variant };
+    }
+  }
+  return null;
+}
