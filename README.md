@@ -54,3 +54,6 @@ Deploy as a single full-stack Next.js application so the storefront and `/api/ra
 - The sample catalog ships with original, self-contained SVG illustrations. They are demo artwork, not photographs or exact variant previews. Confirm redistribution rights for any images you add.
 - Set live Razorpay keys and the matching webhook signing secret only in server-side Slate settings. Never commit credentials. See the [security policy](SECURITY.md).
 
+## License
+
+This template is licensed under the Apache License 2.0. See [LICENSE](LICENSE).
